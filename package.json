@@ -4,11 +4,12 @@
   "private": true,
   "description": "Offline-first football tournament and league manager",
   "scripts": {
-    "build": "node copy-web.js",
+    "build": "node scripts/copy-web.js",
     "android:add": "npx cap add android",
     "android:sync": "npm run build && npx cap sync android",
     "android:debug": "npm run android:sync && cd android && gradlew.bat assembleDebug",
-    "android:release": "npm run android:sync && cd android && gradlew.bat assembleRelease"
+    "android:release": "npm run android:sync && cd android && 
+gradlew.bat assembleRelease"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
