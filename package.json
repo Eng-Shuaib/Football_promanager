@@ -4,7 +4,7 @@
   "private": true,
   "description": "Offline-first football tournament and league manager",
   "scripts": {
-    "build": "node scripts/copy-web.js",
+    "build": "node copy-web.js",
     "android:add": "npx cap add android",
     "android:sync": "npm run build && npx cap sync android",
     "android:debug": "npm run android:sync && cd android && gradlew.bat assembleDebug",
