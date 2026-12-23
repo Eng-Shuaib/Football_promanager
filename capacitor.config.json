@@ -1,0 +1,8 @@
+{
+  "appId": "com.footballpromanager.app",
+  "appName": "Football Pro Manager",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
